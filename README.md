@@ -18,7 +18,7 @@ https://www.kaggle.com/datasets/shashwatwork/dataco-smart-supply-chain-for-big-d
 
 ## How to Run (Databricks)
 1. Upload the dataset CSV into Databricks (DBFS/FileStore).
-2. Import the notebook (`.ipynb`) into your Databricks workspace.
+2. Import the notebook (`dataco_supply_chain_analytics.ipynb`) into your Databricks workspace.
 3. Update the dataset path in the notebook cell (if needed).
 4. Run all cells.
 
